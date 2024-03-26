@@ -12,6 +12,8 @@ Date/Location: 26-March-2024 , Google Meet
  
 * Decision about the distribution of functions and their user stories for the project.
 
+* Decision about the distribution of SRS documentation writing.
+
 * Decision about the programming language that the team will use in the project.
  
 * Decision about the frameworks that the team will use in the project.
