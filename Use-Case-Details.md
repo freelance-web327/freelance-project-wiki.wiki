@@ -214,29 +214,31 @@
 - **Exception:**
   - If the server experiences a heavy load, there may be delays in processing the project creation request. In such cases, the user is informed about the delay and advised to try again later.
 
-
 # Title: Customized Project Proposals
-**Actor:** User (Client & Freelancer)
+- **Actor:** User (Client & Freelancer)
 
 **Scenario:**
 - The user logs into their account and accesses their profile settings.
-- They set their preferred project rates and minimum budget, upload past work samples, and set up an availability calendar. (For freelancers, this involves customizing project proposals. For clients, this involves listing projects for bidding, accessing proposal viewing history, offering feedback, and saving proposals.)
-
-**Exception:**
-- If errors occur during the update process, the system prompts the user to correct them.
-- If the user's session expires due to inactivity, they are redirected to the login page before accessing profile settings to ensure account security.
-- If the upload process fails, the system retains the user's previous portfolio content and prompts them to retry.
-- If errors or conflicts arise during the calendar setup, the system provides feedback and prompts the user to review and correct any issues.
+- **Freelancers:**
+  - They can use ready-made proposal templates and add their work samples, case studies, and certifications directly to proposals.
+- **Clients:**
+  - They can see the proposals they've received, mark the ones they like, and give feedback to freelancers. They can also save proposals they're interested in for later comparison.
 
 **Precondition:**
-- The user must have an account on the Freelancing Marketplace WebApp and be logged in.
+- The user must have an account to be logged in.
 - A stable internet connection is necessary.
 - For clients, depositing funds after posting the project is required.
 
 **Postcondition:**
 - **Successful:**
-  - After updating their profile settings or listing a project, all details are reflected on the platform. For freelancers, customized project proposals are created. For clients, projects are listed for bidding, proposal viewing history is accessible, feedback can be provided, and proposals can be saved.
+  - After making changes to their profile or posting a project, everything shows up correctly. Freelancers get their custom proposals, and clients can see listed projects, view proposal history, give feedback, and save proposals.
 - **Unsuccessful:**
-  - If an error occurs, the system displays a message and advises the user to try again. The entered data is saved for future editing.
+  - If something goes wrong, the system shows an error and tells the user to try again. The data they entered is saved for later.
 - **Exception:**
-  - If the server experiences a heavy load, there may be delays in processing the profile update request. In such cases, the user is informed about the delay and advised to try again later.
+  - If the server is busy, updates to the profile might take longer. In that case, the user is told about the delay and asked to try again later.
+
+**Exception:**
+- If there's a mistake when updating, the system asks the user to fix it.
+- If the user's not active and their session ends, they're sent back to log in for safety.
+- If uploading doesn't work, the system keeps their old stuff and asks them to try again.
+- If there's a problem with the proposal, the system tells the user and helps them fix it.
