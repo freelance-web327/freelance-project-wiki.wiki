@@ -138,7 +138,7 @@
 - No database connection.
 - In the event of excessive server load, users may experience delays.
 
-# Title: Process Payment for Completed Work
+# Title: Payment System
 **Actor:** User
 
 **Scenario:**
