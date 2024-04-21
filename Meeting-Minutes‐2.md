@@ -35,6 +35,7 @@ Create Ul Design for “Advanced Search and Filtering“  | JI | 22/04/2024
 Create Ul Design for “Payment System“  | JI | 22/04/2024
 Create Ul Design for “Admin panel“  | FI | 22/04/2024
 Create Ul Design for “Project Collaboration Tools(Chat system)“  | FI | 22/04/2024
+Create Ul Design for “Homepage“  | FI | 22/04/2024
 
 
 
