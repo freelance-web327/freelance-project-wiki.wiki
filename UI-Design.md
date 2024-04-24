@@ -10,6 +10,10 @@
 ![bidding](https://github.com/cRED-f/cse327-project/assets/127311493/da93672d-b6e9-4004-b721-1bb2c1e4697b)
 
 ---
+## Customize Project Proposal
+![customize](https://github.com/cRED-f/cse327-project/assets/127311493/4526447e-209a-46aa-868b-d673e456535d)
+
+---
 ## User Profile
 ![freelancer](https://github.com/cRED-f/cse327-project/assets/127311493/3ea11f26-1126-455f-b773-a77b62ad47c5)
 
