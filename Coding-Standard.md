@@ -17,12 +17,12 @@ let isStudent = true;
 ```
 
    ### 2.2 Constants
-   - Constants should be written in uppercase letters with underscores to separate words.
+   - Constants should be written in camelCase letters.
 
 **Example:**
 ```
-const MAX_NUMBER = 100;
-const API_URL = 'https://google.com/';
+const maxNumber = 100;
+const apiUrl = 'https://google.com/';
 ```
 
    ### 2.3 Function Names
