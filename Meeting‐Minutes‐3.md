@@ -11,7 +11,7 @@
 **Attendees:**  Md. Fahim Islam (FI) , Md. Estehaar Ahmed Emon (EA) , Md Nafesh Anam (NA), Md. Jahidul Islam (JI)
 
 # Decisions
-* Unit testing tool “Jest” is selected for the project.
+* Unit testing tool “Vitest” is selected for the project.
 
 # Actions
 
